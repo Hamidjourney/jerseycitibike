@@ -1,59 +1,59 @@
 {
-  "latest_month": "2026-10",
+  "latest_month": "2026-11",
   "top5": {
     "starts": {
       "casual": [
         {
           "station_id": "HB107",
           "station_name": "Hudson Pl & Hoboken Terminal",
-          "trips": 1350
-        },
-        {
-          "station_id": "HB609",
-          "station_name": "River St & 1 St",
-          "trips": 851
+          "trips": 865
         },
         {
           "station_id": "JC115",
           "station_name": "Grove St PATH",
-          "trips": 844
+          "trips": 645
         },
         {
-          "station_id": "HB201",
-          "station_name": "12 St & Sinatra Dr N",
-          "trips": 730
+          "station_id": "HB609",
+          "station_name": "River St & 1 St",
+          "trips": 643
         },
         {
-          "station_id": "HB502",
-          "station_name": "11 St & Washington St",
-          "trips": 685
+          "station_id": "HB612",
+          "station_name": "Newark St & Washington St",
+          "trips": 495
+        },
+        {
+          "station_id": "HB101",
+          "station_name": "Hoboken Terminal - Hudson St & Hudson Pl",
+          "trips": 479
         }
       ],
       "member": [
         {
           "station_id": "JC115",
           "station_name": "Grove St PATH",
-          "trips": 4176
+          "trips": 3304
         },
         {
           "station_id": "HB107",
           "station_name": "Hudson Pl & Hoboken Terminal",
-          "trips": 2987
+          "trips": 2186
         },
         {
           "station_id": "HB609",
           "station_name": "River St & 1 St",
-          "trips": 2373
+          "trips": 1971
         },
         {
           "station_id": "JC109",
           "station_name": "Bergen Ave & Sip Ave",
-          "trips": 2086
+          "trips": 1760
         },
         {
-          "station_id": "HB502",
-          "station_name": "11 St & Washington St",
-          "trips": 1848
+          "station_id": "JC009",
+          "station_name": "Hamilton Park",
+          "trips": 1484
         }
       ]
     },
@@ -62,54 +62,54 @@
         {
           "station_id": "HB107",
           "station_name": "Hudson Pl & Hoboken Terminal",
-          "trips": 1189
+          "trips": 788
         },
         {
           "station_id": "HB609",
           "station_name": "River St & 1 St",
-          "trips": 769
+          "trips": 599
         },
         {
           "station_id": "HB612",
           "station_name": "Newark St & Washington St",
-          "trips": 761
+          "trips": 577
         },
         {
           "station_id": "JC115",
           "station_name": "Grove St PATH",
-          "trips": 744
+          "trips": 506
         },
         {
-          "station_id": "HB201",
-          "station_name": "12 St & Sinatra Dr N",
-          "trips": 675
+          "station_id": "JC105",
+          "station_name": "Hoboken Ave at Monmouth St",
+          "trips": 504
         }
       ],
       "member": [
         {
           "station_id": "JC115",
           "station_name": "Grove St PATH",
-          "trips": 4357
-        },
-        {
-          "station_id": "HB107",
-          "station_name": "Hudson Pl & Hoboken Terminal",
-          "trips": 3008
+          "trips": 3434
         },
         {
           "station_id": "HB609",
           "station_name": "River St & 1 St",
-          "trips": 2679
+          "trips": 2241
+        },
+        {
+          "station_id": "HB107",
+          "station_name": "Hudson Pl & Hoboken Terminal",
+          "trips": 2214
         },
         {
           "station_id": "JC109",
           "station_name": "Bergen Ave & Sip Ave",
-          "trips": 1872
+          "trips": 1703
         },
         {
           "station_id": "HB502",
           "station_name": "11 St & Washington St",
-          "trips": 1833
+          "trips": 1520
         }
       ]
     }
@@ -117,106 +117,106 @@
   "net_flow": {
     "casual": [
       {
-        "station_id": "HB107",
-        "station_name": "Hudson Pl & Hoboken Terminal",
-        "net": 161
+        "station_id": "JC115",
+        "station_name": "Grove St PATH",
+        "net": 139
       },
       {
         "station_id": "JC055",
         "station_name": "McGinley Square",
-        "net": 128
+        "net": 92
       },
       {
-        "station_id": "JC115",
-        "station_name": "Grove St PATH",
-        "net": 100
+        "station_id": "HB107",
+        "station_name": "Hudson Pl & Hoboken Terminal",
+        "net": 77
+      },
+      {
+        "station_id": "JC116",
+        "station_name": "Exchange Pl",
+        "net": 52
       },
       {
         "station_id": "HB302",
         "station_name": "6 St & Grand St",
-        "net": 94
-      },
-      {
-        "station_id": "HB609",
-        "station_name": "River St & 1 St",
-        "net": 82
-      },
-      {
-        "station_id": "HB501",
-        "station_name": "Columbus Park - Clinton St & 9 St",
-        "net": -61
-      },
-      {
-        "station_id": "HB612",
-        "station_name": "Newark St & Washington St",
-        "net": -81
-      },
-      {
-        "station_id": "JC082",
-        "station_name": "Manila & 1st",
-        "net": -91
-      },
-      {
-        "station_id": "HB105",
-        "station_name": "City Hall - Washington St & 1 St",
-        "net": -175
-      },
-      {
-        "station_id": "JC109",
-        "station_name": "Bergen Ave & Sip Ave",
-        "net": -184
-      }
-    ],
-    "member": [
-      {
-        "station_id": "JC109",
-        "station_name": "Bergen Ave & Sip Ave",
-        "net": 214
-      },
-      {
-        "station_id": "HB105",
-        "station_name": "City Hall - Washington St & 1 St",
-        "net": 174
-      },
-      {
-        "station_id": "JC022",
-        "station_name": "Oakland Ave",
-        "net": 154
-      },
-      {
-        "station_id": "HB103",
-        "station_name": "South Waterfront Walkway - Sinatra Dr & 1 St",
-        "net": 96
+        "net": 51
       },
       {
         "station_id": "HB202",
         "station_name": "14 St Ferry - 14 St & Shipyard Ln",
-        "net": 89
+        "net": -53
       },
       {
-        "station_id": "JC006",
-        "station_name": "Warren St",
-        "net": -87
+        "station_id": "JC109",
+        "station_name": "Bergen Ave & Sip Ave",
+        "net": -70
       },
       {
-        "station_id": "JC038",
-        "station_name": "Essex Light Rail",
-        "net": -90
+        "station_id": "HB501",
+        "station_name": "Columbus Park - Clinton St & 9 St",
+        "net": -75
       },
       {
-        "station_id": "HB302",
-        "station_name": "6 St & Grand St",
-        "net": -106
+        "station_id": "HB105",
+        "station_name": "City Hall - Washington St & 1 St",
+        "net": -80
+      },
+      {
+        "station_id": "HB612",
+        "station_name": "Newark St & Washington St",
+        "net": -82
+      }
+    ],
+    "member": [
+      {
+        "station_id": "HB612",
+        "station_name": "Newark St & Washington St",
+        "net": 97
+      },
+      {
+        "station_id": "HB501",
+        "station_name": "Columbus Park - Clinton St & 9 St",
+        "net": 94
+      },
+      {
+        "station_id": "HB202",
+        "station_name": "14 St Ferry - 14 St & Shipyard Ln",
+        "net": 82
+      },
+      {
+        "station_id": "HB105",
+        "station_name": "City Hall - Washington St & 1 St",
+        "net": 79
+      },
+      {
+        "station_id": "JC022",
+        "station_name": "Oakland Ave",
+        "net": 78
+      },
+      {
+        "station_id": "JC003",
+        "station_name": "City Hall",
+        "net": -48
+      },
+      {
+        "station_id": "HB502",
+        "station_name": "11 St & Washington St",
+        "net": -59
+      },
+      {
+        "station_id": "JC013",
+        "station_name": "Marin Light Rail",
+        "net": -66
       },
       {
         "station_id": "JC115",
         "station_name": "Grove St PATH",
-        "net": -181
+        "net": -130
       },
       {
         "station_id": "HB609",
         "station_name": "River St & 1 St",
-        "net": -306
+        "net": -270
       }
     ]
   }
